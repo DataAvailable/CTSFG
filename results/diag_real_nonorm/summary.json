@@ -1,0 +1,175 @@
+{
+  "tag": "diag_real_nonorm",
+  "variants": [
+    "N5"
+  ],
+  "folds": [
+    "F1"
+  ],
+  "seeds": [
+    0
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "cuda": false,
+    "device_count": 0,
+    "cpu_threads": 4,
+    "platform": "x86_64"
+  },
+  "config": {
+    "data": {
+      "root": "data/mit",
+      "manifest": "manifest.json",
+      "clip_frames": 16,
+      "sample_interval": 2,
+      "window_stride": 8,
+      "frame_size": 640,
+      "static_size": 128,
+      "patch_size": 64,
+      "roi_size": 96,
+      "num_classes": 30,
+      "max_clips_per_video": 16,
+      "gabor": true,
+      "dynamic_norm": "clip",
+      "seg_mode": "real_green",
+      "seg_checkpoint": "",
+      "cache_dir": "data/mit/cache"
+    },
+    "model": {
+      "hidden_dim": 128,
+      "static_arch": "compact",
+      "static_width": 32,
+      "vit_depth": 2,
+      "vit_heads": 4,
+      "vit_mlp_ratio": 2.0,
+      "dropout": 0.3,
+      "fusion": "attention",
+      "fusion_norm": false,
+      "pca_dim": 96,
+      "classifier_hidden": 128,
+      "num_classes": 30,
+      "branches": "both",
+      "dynamic_input": "selected_patch"
+    },
+    "train": {
+      "epochs": 18,
+      "warmup_epochs": 5,
+      "batch_pairs": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "beta": 0.5,
+      "gamma": 0.001,
+      "att_entropy": 0.2,
+      "temperature": 0.1,
+      "dropout": 0.3,
+      "early_stop_patience": 10,
+      "lr_decay": 0.5,
+      "lr_decay_every": 8,
+      "seed": 0,
+      "device": "cpu",
+      "num_threads": 4,
+      "refit": false,
+      "save_checkpoint": false,
+      "log_every": 4
+    },
+    "variant": {
+      "name": "full",
+      "block": "max_grad",
+      "order": "ordered",
+      "scl": true,
+      "fusion": "attention",
+      "branches": "both",
+      "dynamic_input": "selected_patch"
+    },
+    "folds": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "seeds": [
+      0
+    ],
+    "output_dir": "results",
+    "probes": false
+  },
+  "aggregate": {
+    "N5": {
+      "overall": {
+        "acc": {
+          "mean": 0.6166666666666667,
+          "std": 0.0,
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.6142549315800525,
+          "std": 0.0,
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.6166666666666667,
+          "std": 0.0,
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.5666293782769586,
+          "std": 0.0,
+          "n": 1
+        }
+      },
+      "per_fold": {
+        "F1": {
+          "acc": {
+            "mean": 0.6166666666666667,
+            "std": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.6142549315800525,
+            "std": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.6166666666666667,
+            "std": 0.0,
+            "n": 1
+          },
+          "f1": {
+            "mean": 0.5666293782769586,
+            "std": 0.0,
+            "n": 1
+          }
+        }
+      },
+      "per_seed": {
+        "0": {
+          "acc": {
+            "mean": 0.6166666666666667,
+            "std": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.6142549315800525,
+            "std": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.6166666666666667,
+            "std": 0.0,
+            "n": 1
+          },
+          "f1": {
+            "mean": 0.5666293782769586,
+            "std": 0.0,
+            "n": 1
+          }
+        }
+      },
+      "probes": {},
+      "num_runs": 1
+    }
+  },
+  "elapsed_seconds": 380.62968349456787
+}

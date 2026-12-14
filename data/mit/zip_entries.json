@@ -1,0 +1,812 @@
+[
+ {
+  "name": "cloth0001_wind1.mp4",
+  "crc": 1690276379,
+  "csize": 175504277,
+  "usize": 175912649,
+  "method": 8,
+  "flags": 0,
+  "local_off": 0
+ },
+ {
+  "name": "cloth0001_wind2.mp4",
+  "crc": 3686678814,
+  "csize": 180495578,
+  "usize": 180737672,
+  "method": 8,
+  "flags": 0,
+  "local_off": 175504354
+ },
+ {
+  "name": "cloth0001_wind3.mp4",
+  "crc": 4294872550,
+  "csize": 208116687,
+  "usize": 208299293,
+  "method": 8,
+  "flags": 0,
+  "local_off": 356000009
+ },
+ {
+  "name": "cloth0002_wind1.mp4",
+  "crc": 4181237238,
+  "csize": 121932797,
+  "usize": 122478598,
+  "method": 8,
+  "flags": 0,
+  "local_off": 564116773
+ },
+ {
+  "name": "cloth0002_wind2.mp4",
+  "crc": 488751531,
+  "csize": 136999874,
+  "usize": 137447052,
+  "method": 8,
+  "flags": 0,
+  "local_off": 686049647
+ },
+ {
+  "name": "cloth0002_wind3.mp4",
+  "crc": 1949560220,
+  "csize": 143441624,
+  "usize": 143812891,
+  "method": 8,
+  "flags": 0,
+  "local_off": 823049598
+ },
+ {
+  "name": "cloth0003_wind1.mp4",
+  "crc": 850544418,
+  "csize": 371890326,
+  "usize": 371884269,
+  "method": 8,
+  "flags": 0,
+  "local_off": 966491299
+ },
+ {
+  "name": "cloth0003_wind2.mp4",
+  "crc": 1876700218,
+  "csize": 247311569,
+  "usize": 247302929,
+  "method": 8,
+  "flags": 0,
+  "local_off": 1338381702
+ },
+ {
+  "name": "cloth0003_wind3.mp4",
+  "crc": 218665421,
+  "csize": 244082579,
+  "usize": 244070490,
+  "method": 8,
+  "flags": 0,
+  "local_off": 1585693348
+ },
+ {
+  "name": "cloth0004_wind1.mp4",
+  "crc": 1521611053,
+  "csize": 38989807,
+  "usize": 39739643,
+  "method": 8,
+  "flags": 0,
+  "local_off": 1829776004
+ },
+ {
+  "name": "cloth0004_wind2.mp4",
+  "crc": 3518384738,
+  "csize": 42924745,
+  "usize": 43642674,
+  "method": 8,
+  "flags": 0,
+  "local_off": 1868765888
+ },
+ {
+  "name": "cloth0004_wind3.mp4",
+  "crc": 2344948834,
+  "csize": 54464521,
+  "usize": 55273350,
+  "method": 8,
+  "flags": 0,
+  "local_off": 1911690710
+ },
+ {
+  "name": "cloth0005_wind1.mp4",
+  "crc": 821827775,
+  "csize": 321630316,
+  "usize": 321612682,
+  "method": 8,
+  "flags": 0,
+  "local_off": 1966155308
+ },
+ {
+  "name": "cloth0005_wind2.mp4",
+  "crc": 1974106720,
+  "csize": 237677223,
+  "usize": 237661261,
+  "method": 8,
+  "flags": 0,
+  "local_off": 2287785701
+ },
+ {
+  "name": "cloth0005_wind3.mp4",
+  "crc": 1112738583,
+  "csize": 243803609,
+  "usize": 243789437,
+  "method": 8,
+  "flags": 0,
+  "local_off": 2525463001
+ },
+ {
+  "name": "cloth0006_wind1.mp4",
+  "crc": 2585143563,
+  "csize": 249696094,
+  "usize": 249787569,
+  "method": 8,
+  "flags": 0,
+  "local_off": 2769266687
+ },
+ {
+  "name": "cloth0006_wind2.mp4",
+  "crc": 3385250521,
+  "csize": 245962967,
+  "usize": 246019369,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3018962858
+ },
+ {
+  "name": "cloth0006_wind3.mp4",
+  "crc": 1272609571,
+  "csize": 244718631,
+  "usize": 244767311,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3264925902
+ },
+ {
+  "name": "cloth0007_wind1.mp4",
+  "crc": 491471759,
+  "csize": 19857901,
+  "usize": 20419429,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3509644610
+ },
+ {
+  "name": "cloth0007_wind2.mp4",
+  "crc": 381957419,
+  "csize": 20616122,
+  "usize": 21156095,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3529502588
+ },
+ {
+  "name": "cloth0007_wind3.mp4",
+  "crc": 3145962374,
+  "csize": 23325212,
+  "usize": 23879360,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3550118787
+ },
+ {
+  "name": "cloth0008_wind1.mp4",
+  "crc": 335712251,
+  "csize": 113235515,
+  "usize": 113473005,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3573444076
+ },
+ {
+  "name": "cloth0008_wind2.mp4",
+  "crc": 2588229043,
+  "csize": 131475174,
+  "usize": 131689100,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3686679668
+ },
+ {
+  "name": "cloth0008_wind3.mp4",
+  "crc": 3608666327,
+  "csize": 128319882,
+  "usize": 128482011,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3818154919
+ },
+ {
+  "name": "cloth0009_wind1.mp4",
+  "crc": 945874555,
+  "csize": 251542833,
+  "usize": 251709647,
+  "method": 8,
+  "flags": 0,
+  "local_off": 3946474878
+ },
+ {
+  "name": "cloth0009_wind2.mp4",
+  "crc": 2499939687,
+  "csize": 251634301,
+  "usize": 251780902,
+  "method": 8,
+  "flags": 0,
+  "local_off": 4198017788
+ },
+ {
+  "name": "cloth0009_wind3.mp4",
+  "crc": 3055615992,
+  "csize": 239257560,
+  "usize": 239347810,
+  "method": 8,
+  "flags": 0,
+  "local_off": 4449652166
+ },
+ {
+  "name": "cloth0010_wind1.mp4",
+  "crc": 396639339,
+  "csize": 98123928,
+  "usize": 98524909,
+  "method": 8,
+  "flags": 0,
+  "local_off": 4688909803
+ },
+ {
+  "name": "cloth0010_wind2.mp4",
+  "crc": 1104940038,
+  "csize": 105244903,
+  "usize": 105591960,
+  "method": 8,
+  "flags": 0,
+  "local_off": 4787033808
+ },
+ {
+  "name": "cloth0010_wind3.mp4",
+  "crc": 1421960723,
+  "csize": 109410371,
+  "usize": 109727123,
+  "method": 8,
+  "flags": 0,
+  "local_off": 4892278788
+ },
+ {
+  "name": "cloth0011_wind1.mp4",
+  "crc": 2918510235,
+  "csize": 10942614,
+  "usize": 11264270,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5001689236
+ },
+ {
+  "name": "cloth0011_wind2.mp4",
+  "crc": 1166143407,
+  "csize": 14742489,
+  "usize": 15143634,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5012631927
+ },
+ {
+  "name": "cloth0011_wind3.mp4",
+  "crc": 4156611057,
+  "csize": 17812742,
+  "usize": 18247184,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5027374493
+ },
+ {
+  "name": "cloth0012_wind1.mp4",
+  "crc": 2908218511,
+  "csize": 50557970,
+  "usize": 51568398,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5045187312
+ },
+ {
+  "name": "cloth0012_wind2.mp4",
+  "crc": 1589466246,
+  "csize": 58054438,
+  "usize": 59080817,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5095745359
+ },
+ {
+  "name": "cloth0012_wind3.mp4",
+  "crc": 721137855,
+  "csize": 58727609,
+  "usize": 59657976,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5153799874
+ },
+ {
+  "name": "cloth0013_wind1.mp4",
+  "crc": 1339531251,
+  "csize": 33447357,
+  "usize": 34377201,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5212527560
+ },
+ {
+  "name": "cloth0013_wind2.mp4",
+  "crc": 2207084663,
+  "csize": 37059063,
+  "usize": 37981259,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5245974994
+ },
+ {
+  "name": "cloth0013_wind3.mp4",
+  "crc": 3837067361,
+  "csize": 39392673,
+  "usize": 40311583,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5283034134
+ },
+ {
+  "name": "cloth0014_wind1.mp4",
+  "crc": 2709152142,
+  "csize": 45367782,
+  "usize": 46174218,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5322426884
+ },
+ {
+  "name": "cloth0014_wind2.mp4",
+  "crc": 3409825201,
+  "csize": 52111623,
+  "usize": 52982859,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5367794743
+ },
+ {
+  "name": "cloth0014_wind3.mp4",
+  "crc": 3904648237,
+  "csize": 60361092,
+  "usize": 61287489,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5419906443
+ },
+ {
+  "name": "cloth0015_wind1.mp4",
+  "crc": 310188354,
+  "csize": 137388592,
+  "usize": 138263525,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5480267612
+ },
+ {
+  "name": "cloth0015_wind2.mp4",
+  "crc": 2632499263,
+  "csize": 96897248,
+  "usize": 97374257,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5617656281
+ },
+ {
+  "name": "cloth0015_wind3.mp4",
+  "crc": 93813208,
+  "csize": 109903822,
+  "usize": 110418252,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5714553606
+ },
+ {
+  "name": "cloth0016_wind1.mp4",
+  "crc": 2646124854,
+  "csize": 140284590,
+  "usize": 140686496,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5824457505
+ },
+ {
+  "name": "cloth0016_wind2.mp4",
+  "crc": 1236493313,
+  "csize": 142179148,
+  "usize": 142446702,
+  "method": 8,
+  "flags": 0,
+  "local_off": 5964742172
+ },
+ {
+  "name": "cloth0016_wind3.mp4",
+  "crc": 2499221084,
+  "csize": 134302970,
+  "usize": 134507453,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6106921397
+ },
+ {
+  "name": "cloth0017_wind1.mp4",
+  "crc": 2432458435,
+  "csize": 105774994,
+  "usize": 106196823,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6241224444
+ },
+ {
+  "name": "cloth0017_wind2.mp4",
+  "crc": 2780845316,
+  "csize": 114492252,
+  "usize": 114868905,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6346999515
+ },
+ {
+  "name": "cloth0017_wind3.mp4",
+  "crc": 1223734349,
+  "csize": 120011925,
+  "usize": 120321388,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6461491844
+ },
+ {
+  "name": "cloth0018_wind1.mp4",
+  "crc": 1611385879,
+  "csize": 220478299,
+  "usize": 220561048,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6581503846
+ },
+ {
+  "name": "cloth0018_wind2.mp4",
+  "crc": 3969291912,
+  "csize": 192924051,
+  "usize": 192955533,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6801982222
+ },
+ {
+  "name": "cloth0018_wind3.mp4",
+  "crc": 3720850392,
+  "csize": 196420070,
+  "usize": 196438467,
+  "method": 8,
+  "flags": 0,
+  "local_off": 6994906350
+ },
+ {
+  "name": "cloth0019_wind1.mp4",
+  "crc": 4146418724,
+  "csize": 276162511,
+  "usize": 276202880,
+  "method": 8,
+  "flags": 0,
+  "local_off": 7191326497
+ },
+ {
+  "name": "cloth0019_wind2.mp4",
+  "crc": 2522371675,
+  "csize": 251088349,
+  "usize": 251128756,
+  "method": 8,
+  "flags": 0,
+  "local_off": 7467489085
+ },
+ {
+  "name": "cloth0019_wind3.mp4",
+  "crc": 335434576,
+  "csize": 241715020,
+  "usize": 241732005,
+  "method": 8,
+  "flags": 0,
+  "local_off": 7718577511
+ },
+ {
+  "name": "cloth0020_wind1.mp4",
+  "crc": 2123237863,
+  "csize": 56903972,
+  "usize": 57420029,
+  "method": 8,
+  "flags": 0,
+  "local_off": 7960292608
+ },
+ {
+  "name": "cloth0020_wind2.mp4",
+  "crc": 818732261,
+  "csize": 64677236,
+  "usize": 65213278,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8017196657
+ },
+ {
+  "name": "cloth0020_wind3.mp4",
+  "crc": 2222282221,
+  "csize": 65702231,
+  "usize": 66214406,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8081873970
+ },
+ {
+  "name": "cloth0021_wind1.mp4",
+  "crc": 2289973218,
+  "csize": 85152922,
+  "usize": 85760254,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8147576278
+ },
+ {
+  "name": "cloth0021_wind2.mp4",
+  "crc": 1728669354,
+  "csize": 99268265,
+  "usize": 99847674,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8232729277
+ },
+ {
+  "name": "cloth0021_wind3.mp4",
+  "crc": 357992645,
+  "csize": 100800545,
+  "usize": 101301664,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8331997619
+ },
+ {
+  "name": "cloth0022_wind1.mp4",
+  "crc": 1794360019,
+  "csize": 248434082,
+  "usize": 248473935,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8432798241
+ },
+ {
+  "name": "cloth0022_wind2.mp4",
+  "crc": 1037370344,
+  "csize": 245365695,
+  "usize": 245386340,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8681232400
+ },
+ {
+  "name": "cloth0022_wind3.mp4",
+  "crc": 4073559093,
+  "csize": 316139161,
+  "usize": 316131933,
+  "method": 8,
+  "flags": 0,
+  "local_off": 8926598172
+ },
+ {
+  "name": "cloth0023_wind1.mp4",
+  "crc": 236103739,
+  "csize": 277439224,
+  "usize": 277763388,
+  "method": 8,
+  "flags": 0,
+  "local_off": 9242737410
+ },
+ {
+  "name": "cloth0023_wind2.mp4",
+  "crc": 1311334068,
+  "csize": 244697984,
+  "usize": 244862824,
+  "method": 8,
+  "flags": 0,
+  "local_off": 9520176711
+ },
+ {
+  "name": "cloth0023_wind3.mp4",
+  "crc": 4004424373,
+  "csize": 258446978,
+  "usize": 258570915,
+  "method": 8,
+  "flags": 0,
+  "local_off": 9764874772
+ },
+ {
+  "name": "cloth0024_wind1.mp4",
+  "crc": 4176073716,
+  "csize": 54293358,
+  "usize": 55031133,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10023321827
+ },
+ {
+  "name": "cloth0024_wind2.mp4",
+  "crc": 4042830907,
+  "csize": 41001567,
+  "usize": 41571355,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10077615262
+ },
+ {
+  "name": "cloth0024_wind3.mp4",
+  "crc": 2670584867,
+  "csize": 48190523,
+  "usize": 48818948,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10118616906
+ },
+ {
+  "name": "cloth0025_wind1.mp4",
+  "crc": 1786856905,
+  "csize": 49159684,
+  "usize": 49788953,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10166807506
+ },
+ {
+  "name": "cloth0025_wind2.mp4",
+  "crc": 4287361085,
+  "csize": 49589576,
+  "usize": 50145576,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10215967267
+ },
+ {
+  "name": "cloth0025_wind3.mp4",
+  "crc": 2698148271,
+  "csize": 52436383,
+  "usize": 52959784,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10265556920
+ },
+ {
+  "name": "cloth0026_wind1.mp4",
+  "crc": 1125672865,
+  "csize": 109843496,
+  "usize": 110170820,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10317993380
+ },
+ {
+  "name": "cloth0026_wind2.mp4",
+  "crc": 2946386804,
+  "csize": 125935661,
+  "usize": 126211908,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10427836953
+ },
+ {
+  "name": "cloth0026_wind3.mp4",
+  "crc": 2429117399,
+  "csize": 135001122,
+  "usize": 135269896,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10553772691
+ },
+ {
+  "name": "cloth0027_wind1.mp4",
+  "crc": 2055752288,
+  "csize": 242986739,
+  "usize": 242992223,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10688773890
+ },
+ {
+  "name": "cloth0027_wind2.mp4",
+  "crc": 2713433063,
+  "csize": 245552321,
+  "usize": 245557289,
+  "method": 8,
+  "flags": 0,
+  "local_off": 10931760706
+ },
+ {
+  "name": "cloth0027_wind3.mp4",
+  "crc": 158170291,
+  "csize": 277696611,
+  "usize": 277685592,
+  "method": 8,
+  "flags": 0,
+  "local_off": 11177313104
+ },
+ {
+  "name": "cloth0028_wind1.mp4",
+  "crc": 1964552616,
+  "csize": 190536305,
+  "usize": 190692505,
+  "method": 8,
+  "flags": 0,
+  "local_off": 11455009792
+ },
+ {
+  "name": "cloth0028_wind2.mp4",
+  "crc": 2967954823,
+  "csize": 209673620,
+  "usize": 209770663,
+  "method": 8,
+  "flags": 0,
+  "local_off": 11645546174
+ },
+ {
+  "name": "cloth0028_wind3.mp4",
+  "crc": 3742635181,
+  "csize": 225182433,
+  "usize": 225248588,
+  "method": 8,
+  "flags": 0,
+  "local_off": 11855219871
+ },
+ {
+  "name": "cloth0029_wind1.mp4",
+  "crc": 3750757672,
+  "csize": 195737788,
+  "usize": 195864923,
+  "method": 8,
+  "flags": 0,
+  "local_off": 12080402381
+ },
+ {
+  "name": "cloth0029_wind2.mp4",
+  "crc": 2494738274,
+  "csize": 186298167,
+  "usize": 186370798,
+  "method": 8,
+  "flags": 0,
+  "local_off": 12276140246
+ },
+ {
+  "name": "cloth0029_wind3.mp4",
+  "crc": 2157064027,
+  "csize": 193497640,
+  "usize": 193544354,
+  "method": 8,
+  "flags": 0,
+  "local_off": 12462438490
+ },
+ {
+  "name": "cloth0030_wind1.mp4",
+  "crc": 3971495928,
+  "csize": 137201325,
+  "usize": 137450107,
+  "method": 8,
+  "flags": 0,
+  "local_off": 12655936207
+ },
+ {
+  "name": "cloth0030_wind2.mp4",
+  "crc": 480875524,
+  "csize": 142000755,
+  "usize": 142206388,
+  "method": 8,
+  "flags": 0,
+  "local_off": 12793137609
+ },
+ {
+  "name": "cloth0030_wind3.mp4",
+  "crc": 2082963636,
+  "csize": 145612689,
+  "usize": 145800287,
+  "method": 8,
+  "flags": 0,
+  "local_off": 12935138441
+ }
+]

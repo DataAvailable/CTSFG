@@ -1,0 +1,182 @@
+[data] using U-Net segmenter checkpoints/seg_unet.pt
+[data] videos=144 classes=12 clips=720 winds=[1, 2, 3]
+
+[main_v3/full/F1/s0] clips train=240 val=240 test=240 | params=2.01M
+[main_v3/full/F1/s0] stage-1 warm-up: 10 epochs (SCL=on)
+[main_v3/full/F1/s0] [warm 001] loss=2.8084 scl=1.4066 aux_ce=2.1051
+[main_v3/full/F1/s0] [warm 004] loss=1.8805 scl=1.0509 aux_ce=1.3550
+[main_v3/full/F1/s0] [warm 008] loss=1.9133 scl=1.1524 aux_ce=1.3371
+[main_v3/full/F1/s0] PCA fitted on 240 clips: 64 components
+[main_v3/full/F1/s0] [warm 010] val acc=10.00 f1=6.20
+[main_v3/full/F1/s0] [joint 011] loss=2.8816 ce=2.3559 scl=1.1445 reg=67.3835 | val acc=38.33 f1=25.99 a_s=0.77
+[main_v3/full/F1/s0] [joint 012] loss=2.3784 ce=1.7819 scl=1.1587 reg=88.8407 | val acc=46.25 f1=33.98 a_s=0.90
+[main_v3/full/F1/s0] [joint 013] loss=2.1996 ce=1.6798 scl=1.0588 reg=84.7662 | val acc=48.75 f1=34.86 a_s=0.71
+[main_v3/full/F1/s0] [joint 014] loss=1.9407 ce=1.4293 scl=1.0704 reg=82.6068 | val acc=49.17 f1=33.55 a_s=0.82
+[main_v3/full/F1/s0] [joint 015] loss=1.8093 ce=1.3363 scl=0.9651 reg=86.9284 | val acc=49.58 f1=33.06 a_s=0.67
+[main_v3/full/F1/s0] [joint 016] loss=1.8676 ce=1.3752 scl=1.0583 reg=78.0583 | val acc=50.42 f1=34.76 a_s=0.76
+[main_v3/full/F1/s0] [joint 017] loss=1.8562 ce=1.3435 scl=1.1171 reg=73.4373 | val acc=42.50 f1=27.60 a_s=0.64
+[main_v3/full/F1/s0] [joint 018] loss=1.5831 ce=1.1295 scl=0.9997 reg=72.4283 | val acc=33.75 f1=21.41 a_s=0.74
+[main_v3/full/F1/s0] [joint 019] loss=1.4912 ce=1.0245 scl=1.0224 reg=74.0965 | val acc=48.33 f1=36.00 a_s=0.65
+[main_v3/full/F1/s0] [joint 020] loss=1.5017 ce=1.0608 scl=0.9910 reg=69.4331 | val acc=47.50 f1=32.15 a_s=0.67
+[main_v3/full/F1/s0] [joint 021] loss=1.4699 ce=1.0205 scl=1.0174 reg=67.3616 | val acc=41.67 f1=32.91 a_s=0.66
+[main_v3/full/F1/s0] [joint 022] loss=1.3230 ce=0.9108 scl=0.9096 reg=74.7030 | val acc=52.08 f1=41.71 a_s=0.72
+[main_v3/full/F1/s0] [joint 023] loss=1.7048 ce=1.1412 scl=1.2360 reg=69.1050 | val acc=47.50 f1=38.22 a_s=0.65
+[main_v3/full/F1/s0] [joint 024] loss=1.4074 ce=0.9672 scl=1.0015 reg=65.1912 | val acc=54.17 f1=48.07 a_s=0.64
+[main_v3/full/F1/s0] [joint 025] loss=1.2230 ce=0.8295 scl=0.8875 reg=70.0911 | val acc=48.33 f1=40.08 a_s=0.58
+[main_v3/full/F1/s0] [joint 026] loss=1.2353 ce=0.7831 scl=1.0417 reg=62.6083 | val acc=54.58 f1=47.87 a_s=0.63
+[main_v3/full/F1/s0] [joint 027] loss=1.1385 ce=0.7099 scl=0.9884 reg=64.7124 | val acc=66.25 f1=64.70 a_s=0.63
+[main_v3/full/F1/s0] [joint 028] loss=1.2126 ce=0.7827 scl=0.9899 reg=64.6796 | val acc=72.92 f1=72.56 a_s=0.58
+[main_v3/full/F1/s0] [joint 029] loss=1.1605 ce=0.7176 scl=1.0354 reg=60.2293 | val acc=62.92 f1=60.74 a_s=0.60
+[main_v3/full/F1/s0] [joint 030] loss=1.1728 ce=0.7432 scl=0.9827 reg=66.3906 | val acc=66.67 f1=64.88 a_s=0.62
+[main_v3/full/F1/s0] restored best epoch 28 (val f1=72.56)
+[main_v3/full/F1/s0] inner-val acc=72.92 f1=72.56
+[main_v3/full/F1/s0][refit] stage-1 warm-up: 9 epochs (SCL=on)
+[main_v3/full/F1/s0][refit] [warm 001] loss=2.7634 scl=1.4605 aux_ce=2.0332
+[main_v3/full/F1/s0][refit] [warm 004] loss=1.8217 scl=1.0908 aux_ce=1.2763
+[main_v3/full/F1/s0][refit] [warm 008] loss=1.6460 scl=1.1051 aux_ce=1.0934
+[main_v3/full/F1/s0][refit] PCA fitted on 480 clips: 64 components
+[main_v3/full/F1/s0][refit] [joint 010] loss=2.6230 ce=2.0681 scl=1.1151
+[main_v3/full/F1/s0][refit] [joint 011] loss=1.8593 ce=1.3799 scl=0.9980
+[main_v3/full/F1/s0][refit] [joint 012] loss=1.7015 ce=1.1940 scl=1.0745
+[main_v3/full/F1/s0][refit] [joint 013] loss=1.6680 ce=1.1519 scl=1.1085
+[main_v3/full/F1/s0][refit] [joint 014] loss=1.4786 ce=1.0348 scl=0.9652
+[main_v3/full/F1/s0][refit] [joint 015] loss=1.6734 ce=1.1486 scl=1.1263
+[main_v3/full/F1/s0][refit] [joint 016] loss=1.4961 ce=0.9884 scl=1.1145
+[main_v3/full/F1/s0][refit] [joint 017] loss=1.2867 ce=0.8119 scl=1.0544
+[main_v3/full/F1/s0][refit] [joint 018] loss=1.1370 ce=0.7186 scl=0.9432
+[main_v3/full/F1/s0][refit] [joint 019] loss=1.3210 ce=0.8681 scl=1.0150
+[main_v3/full/F1/s0][refit] [joint 020] loss=1.3607 ce=0.9217 scl=1.0075
+[main_v3/full/F1/s0][refit] [joint 021] loss=1.2783 ce=0.8137 scl=1.0680
+[main_v3/full/F1/s0][refit] [joint 022] loss=1.2728 ce=0.8339 scl=1.0239
+[main_v3/full/F1/s0][refit] [joint 023] loss=1.3817 ce=0.8842 scl=1.1610
+[main_v3/full/F1/s0][refit] [joint 024] loss=1.2685 ce=0.8610 scl=0.9731
+[main_v3/full/F1/s0][refit] [joint 025] loss=1.0032 ce=0.6169 scl=0.9257
+[main_v3/full/F1/s0][refit] [joint 026] loss=1.1543 ce=0.7251 scl=1.0126
+[main_v3/full/F1/s0][refit] [joint 027] loss=1.0279 ce=0.6247 scl=0.9743
+[main_v3/full/F1/s0][refit] [joint 028] loss=0.9216 ce=0.5290 scl=0.9479
+[main_v3/full/F1/s0] TEST acc=68.33 precision=70.73 recall=68.33 f1=66.29 alpha_s=0.62
+[main_v3/full/F1/s0] probe static: acc=47.92 auc=0.9522
+[main_v3/full/F1/s0] probe dynamic: acc=12.08 auc=0.6353
+[main_v3/full/F1/s0] probe fused: acc=71.67 auc=0.9815
+
+[main_v3/full/F2/s0] clips train=240 val=240 test=240 | params=2.01M
+[main_v3/full/F2/s0] stage-1 warm-up: 10 epochs (SCL=on)
+[main_v3/full/F2/s0] [warm 001] loss=2.8814 scl=1.4277 aux_ce=2.1676
+[main_v3/full/F2/s0] [warm 004] loss=1.7291 scl=1.0634 aux_ce=1.1974
+[main_v3/full/F2/s0] [warm 008] loss=1.8530 scl=1.0621 aux_ce=1.3219
+[main_v3/full/F2/s0] PCA fitted on 240 clips: 64 components
+[main_v3/full/F2/s0] [warm 010] val acc=25.00 f1=14.10
+[main_v3/full/F2/s0] [joint 011] loss=2.6597 ce=2.1374 scl=1.0942 reg=77.3273 | val acc=39.17 f1=28.58 a_s=0.76
+[main_v3/full/F2/s0] [joint 012] loss=2.3832 ce=1.7540 scl=1.2975 reg=80.2738 | val acc=47.92 f1=35.60 a_s=0.74
+[main_v3/full/F2/s0] [joint 013] loss=2.0382 ce=1.5098 scl=1.0507 reg=91.6263 | val acc=48.33 f1=33.06 a_s=0.75
+[main_v3/full/F2/s0] [joint 014] loss=1.9179 ce=1.3800 scl=1.0856 reg=90.5447 | val acc=45.42 f1=32.48 a_s=0.83
+[main_v3/full/F2/s0] [joint 015] loss=1.7720 ce=1.2797 scl=0.9992 reg=89.3569 | val acc=34.58 f1=20.94 a_s=0.66
+[main_v3/full/F2/s0] [joint 016] loss=1.8377 ce=1.3082 scl=1.1149 reg=82.3481 | val acc=41.67 f1=25.56 a_s=0.72
+[main_v3/full/F2/s0] [joint 017] loss=1.9220 ce=1.3117 scl=1.3126 reg=74.5240 | val acc=40.42 f1=31.38 a_s=0.63
+[main_v3/full/F2/s0] [joint 018] loss=1.5394 ce=1.0991 scl=0.9665 reg=74.0838 | val acc=52.08 f1=40.82 a_s=0.71
+[main_v3/full/F2/s0] [joint 019] loss=1.4933 ce=1.0077 scl=1.0700 reg=73.4985 | val acc=55.42 f1=44.97 a_s=0.69
+[main_v3/full/F2/s0] [joint 020] loss=1.5276 ce=1.0529 scl=1.0446 reg=73.3568 | val acc=56.25 f1=45.44 a_s=0.71
+[main_v3/full/F2/s0] [joint 021] loss=1.3609 ce=0.9133 scl=1.0125 reg=69.5164 | val acc=57.08 f1=49.85 a_s=0.63
+[main_v3/full/F2/s0] [joint 022] loss=1.2394 ce=0.8356 scl=0.8937 reg=76.9725 | val acc=58.75 f1=52.53 a_s=0.71
+[main_v3/full/F2/s0] [joint 023] loss=1.4755 ce=0.9139 scl=1.2303 reg=73.2410 | val acc=72.92 f1=72.39 a_s=0.49
+[main_v3/full/F2/s0] [joint 024] loss=1.2371 ce=0.8550 scl=0.8942 reg=67.3679 | val acc=52.08 f1=51.14 a_s=0.57
+[main_v3/full/F2/s0] [joint 025] loss=1.1821 ce=0.7871 scl=0.8909 reg=73.3411 | val acc=68.33 f1=66.69 a_s=0.64
+[main_v3/full/F2/s0] [joint 026] loss=1.1745 ce=0.7321 scl=0.9912 reg=72.2246 | val acc=66.25 f1=65.93 a_s=0.60
+[main_v3/full/F2/s0] [joint 027] loss=0.9890 ce=0.5957 scl=0.9136 reg=68.5657 | val acc=69.58 f1=69.12 a_s=0.60
+[main_v3/full/F2/s0] [joint 028] loss=0.9536 ce=0.5540 scl=0.9223 reg=70.0013 | val acc=68.33 f1=67.20 a_s=0.64
+[main_v3/full/F2/s0] [joint 029] loss=1.0362 ce=0.6227 scl=0.9388 reg=72.2157 | val acc=65.83 f1=65.45 a_s=0.56
+[main_v3/full/F2/s0] [joint 030] loss=1.0444 ce=0.6224 scl=0.9723 reg=69.2929 | val acc=72.92 f1=72.19 a_s=0.61
+[main_v3/full/F2/s0] restored best epoch 23 (val f1=72.39)
+[main_v3/full/F2/s0] inner-val acc=72.92 f1=72.39
+[main_v3/full/F2/s0][refit] stage-1 warm-up: 7 epochs (SCL=on)
+[main_v3/full/F2/s0][refit] [warm 001] loss=2.5630 scl=1.3379 aux_ce=1.8941
+[main_v3/full/F2/s0][refit] [warm 004] loss=1.6871 scl=0.9917 aux_ce=1.1912
+[main_v3/full/F2/s0][refit] PCA fitted on 480 clips: 64 components
+[main_v3/full/F2/s0][refit] [joint 008] loss=2.6247 ce=2.0677 scl=1.1290
+[main_v3/full/F2/s0][refit] [joint 009] loss=2.0063 ce=1.4454 scl=1.1339
+[main_v3/full/F2/s0][refit] [joint 010] loss=1.8273 ce=1.3128 scl=1.0737
+[main_v3/full/F2/s0][refit] [joint 011] loss=1.5686 ce=1.1032 scl=1.0175
+[main_v3/full/F2/s0][refit] [joint 012] loss=1.6309 ce=1.1297 scl=1.1027
+[main_v3/full/F2/s0][refit] [joint 013] loss=1.6840 ce=1.2028 scl=1.0729
+[main_v3/full/F2/s0][refit] [joint 014] loss=1.4113 ce=0.9973 scl=0.9557
+[main_v3/full/F2/s0][refit] [joint 015] loss=1.6377 ce=1.1299 scl=1.1287
+[main_v3/full/F2/s0][refit] [joint 016] loss=1.5272 ce=1.0538 scl=1.0690
+[main_v3/full/F2/s0][refit] [joint 017] loss=1.4903 ce=1.0051 scl=1.1130
+[main_v3/full/F2/s0][refit] [joint 018] loss=1.1701 ce=0.7473 scl=0.9682
+[main_v3/full/F2/s0][refit] [joint 019] loss=1.3347 ce=0.9073 scl=0.9971
+[main_v3/full/F2/s0][refit] [joint 020] loss=1.3244 ce=0.8725 scl=1.0418
+[main_v3/full/F2/s0][refit] [joint 021] loss=1.1742 ce=0.7619 scl=0.9871
+[main_v3/full/F2/s0][refit] [joint 022] loss=1.2736 ce=0.8207 scl=1.0386
+[main_v3/full/F2/s0][refit] [joint 023] loss=1.2615 ce=0.7939 scl=1.0950
+[main_v3/full/F2/s0] TEST acc=74.17 precision=77.58 recall=74.17 f1=73.13 alpha_s=0.61
+[main_v3/full/F2/s0] probe static: acc=49.17 auc=0.9495
+[main_v3/full/F2/s0] probe dynamic: acc=11.25 auc=0.5705
+[main_v3/full/F2/s0] probe fused: acc=68.75 auc=0.9785
+
+[main_v3/full/F3/s0] clips train=240 val=240 test=240 | params=2.01M
+[main_v3/full/F3/s0] stage-1 warm-up: 10 epochs (SCL=on)
+[main_v3/full/F3/s0] [warm 001] loss=2.7923 scl=1.3974 aux_ce=2.0936
+[main_v3/full/F3/s0] [warm 004] loss=1.7778 scl=1.0561 aux_ce=1.2497
+[main_v3/full/F3/s0] [warm 008] loss=1.8124 scl=1.0741 aux_ce=1.2754
+[main_v3/full/F3/s0] PCA fitted on 240 clips: 64 components
+[main_v3/full/F3/s0] [warm 010] val acc=7.92 f1=3.30
+[main_v3/full/F3/s0] [joint 011] loss=2.7202 ce=2.2130 scl=1.0495 reg=77.5090 | val acc=42.08 f1=27.00 a_s=0.84
+[main_v3/full/F3/s0] [joint 012] loss=2.3189 ce=1.6197 scl=1.3585 reg=88.9871 | val acc=48.33 f1=33.10 a_s=0.89
+[main_v3/full/F3/s0] [joint 013] loss=2.0267 ce=1.5134 scl=1.0299 reg=85.5919 | val acc=48.33 f1=32.41 a_s=0.78
+[main_v3/full/F3/s0] [joint 014] loss=1.8644 ce=1.3764 scl=1.0163 reg=82.7970 | val acc=42.08 f1=28.76 a_s=0.65
+[main_v3/full/F3/s0] [joint 015] loss=1.6686 ce=1.1852 scl=0.9918 reg=85.2685 | val acc=38.75 f1=27.47 a_s=0.70
+[main_v3/full/F3/s0] [joint 016] loss=1.7512 ce=1.1715 scl=1.1662 reg=88.9142 | val acc=51.25 f1=39.42 a_s=0.76
+[main_v3/full/F3/s0] [joint 017] loss=1.7874 ce=1.2654 scl=1.1423 reg=72.2673 | val acc=51.67 f1=40.37 a_s=0.72
+[main_v3/full/F3/s0] [joint 018] loss=1.4534 ce=1.0281 scl=0.9233 reg=76.6228 | val acc=53.75 f1=44.50 a_s=0.73
+[main_v3/full/F3/s0] [joint 019] loss=1.4563 ce=0.9770 scl=1.0243 reg=77.4839 | val acc=43.75 f1=32.67 a_s=0.73
+[main_v3/full/F3/s0] [joint 020] loss=1.5725 ce=1.0957 scl=0.9701 reg=84.6291 | val acc=53.75 f1=44.53 a_s=0.68
+[main_v3/full/F3/s0] [joint 021] loss=1.4875 ce=1.0187 scl=1.0216 reg=72.7076 | val acc=47.08 f1=38.56 a_s=0.79
+[main_v3/full/F3/s0] [joint 022] loss=1.3266 ce=0.8943 scl=0.8985 reg=80.7841 | val acc=53.75 f1=47.57 a_s=0.70
+[main_v3/full/F3/s0] [joint 023] loss=1.6580 ce=1.0677 scl=1.2867 reg=67.4290 | val acc=56.25 f1=50.90 a_s=0.64
+[main_v3/full/F3/s0] [joint 024] loss=1.4081 ce=0.9690 scl=0.9423 reg=74.7187 | val acc=49.17 f1=39.60 a_s=0.77
+[main_v3/full/F3/s0] [joint 025] loss=1.2823 ce=0.8684 scl=0.9005 reg=72.9370 | val acc=54.58 f1=47.95 a_s=0.62
+[main_v3/full/F3/s0] [joint 026] loss=1.3432 ce=0.8661 scl=1.0599 reg=65.6891 | val acc=53.33 f1=49.33 a_s=0.68
+[main_v3/full/F3/s0] [joint 027] loss=1.2357 ce=0.8047 scl=0.9719 reg=65.3232 | val acc=51.67 f1=45.66 a_s=0.62
+[main_v3/full/F3/s0] [joint 028] loss=1.1816 ce=0.7327 scl=1.0106 reg=64.9445 | val acc=52.08 f1=46.32 a_s=0.63
+[main_v3/full/F3/s0] [joint 029] loss=1.3606 ce=0.9054 scl=1.0187 reg=65.9559 | val acc=54.17 f1=49.41 a_s=0.66
+[main_v3/full/F3/s0] [joint 030] loss=1.3318 ce=0.8953 scl=0.9998 reg=62.0127 | val acc=53.33 f1=45.82 a_s=0.62
+[main_v3/full/F3/s0] restored best epoch 23 (val f1=50.90)
+[main_v3/full/F3/s0] inner-val acc=56.25 f1=50.90
+[main_v3/full/F3/s0][refit] stage-1 warm-up: 7 epochs (SCL=on)
+[main_v3/full/F3/s0][refit] [warm 001] loss=2.5834 scl=1.3922 aux_ce=1.8873
+[main_v3/full/F3/s0][refit] [warm 004] loss=1.7274 scl=1.0505 aux_ce=1.2021
+[main_v3/full/F3/s0][refit] PCA fitted on 480 clips: 64 components
+[main_v3/full/F3/s0][refit] [joint 008] loss=2.6154 ce=2.0328 scl=1.1826
+[main_v3/full/F3/s0][refit] [joint 009] loss=1.9873 ce=1.4073 scl=1.1606
+[main_v3/full/F3/s0][refit] [joint 010] loss=1.8021 ce=1.2810 scl=1.0756
+[main_v3/full/F3/s0][refit] [joint 011] loss=1.6152 ce=1.1239 scl=1.0289
+[main_v3/full/F3/s0][refit] [joint 012] loss=1.5930 ce=1.0988 scl=1.0889
+[main_v3/full/F3/s0][refit] [joint 013] loss=1.6373 ce=1.1461 scl=1.1034
+[main_v3/full/F3/s0][refit] [joint 014] loss=1.4604 ce=1.0310 scl=0.9835
+[main_v3/full/F3/s0][refit] [joint 015] loss=1.6166 ce=1.1221 scl=1.1239
+[main_v3/full/F3/s0][refit] [joint 016] loss=1.4351 ce=0.9832 scl=1.0378
+[main_v3/full/F3/s0][refit] [joint 017] loss=1.4274 ce=0.9629 scl=1.0800
+[main_v3/full/F3/s0][refit] [joint 018] loss=1.2166 ce=0.7893 scl=0.9890
+[main_v3/full/F3/s0][refit] [joint 019] loss=1.2556 ce=0.8008 scl=1.0354
+[main_v3/full/F3/s0][refit] [joint 020] loss=1.2849 ce=0.8374 scl=1.0349
+[main_v3/full/F3/s0][refit] [joint 021] loss=1.1887 ce=0.7468 scl=1.0258
+[main_v3/full/F3/s0][refit] [joint 022] loss=1.1327 ce=0.7279 scl=0.9762
+[main_v3/full/F3/s0][refit] [joint 023] loss=1.1503 ce=0.7113 scl=1.0400
+[main_v3/full/F3/s0] TEST acc=67.50 precision=69.52 recall=67.50 f1=66.52 alpha_s=0.52
+[main_v3/full/F3/s0] probe static: acc=48.75 auc=0.9488
+[main_v3/full/F3/s0] probe dynamic: acc=17.08 auc=0.6275
+[main_v3/full/F3/s0] probe fused: acc=66.67 auc=0.9739
+
+========================================================================================
+VARIANT SUMMARY (clip-level, folds averaged per seed, mean +/- sample SD over seeds)
+========================================================================================
+variant         M-Acc       M-Pr       M-Re       M-F1
+full          70.00±0.00    72.61±0.00    70.00±0.00    68.65±0.00
+
+representation probes [full] (macro-AUC):
+  static   AUC=0.9502±0.0018  acc=48.61%
+  dynamic  AUC=0.6111±0.0354  acc=13.47%
+  fused    AUC=0.9780±0.0038  acc=69.03%
+========================================================================================
+
+[done] 3 runs in 915.6s -> results/main_v3

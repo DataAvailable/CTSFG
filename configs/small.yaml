@@ -1,0 +1,65 @@
+# CPU-scale configuration used for the end-to-end reproduction in this
+# workspace.  It follows the paper's architecture and protocol but reduces
+# resolution, width and epochs so that the full cross-wind experiment runs on
+# 4 CPU cores.
+data:
+  root: data/synthetic
+  manifest: manifest.json
+  clip_frames: 16
+  sample_interval: 2
+  window_stride: 4
+  frame_size: 128
+  static_size: 96
+  patch_size: 64
+  roi_size: 96
+  num_classes: 12
+  gabor: true
+  dynamic_norm: clip
+  seg_mode: unet
+  seg_checkpoint: checkpoints/seg_unet.pt
+model:
+  hidden_dim: 128
+  static_arch: compact
+  static_width: 32
+  vit_depth: 2
+  vit_heads: 4
+  vit_mlp_ratio: 2.0
+  dropout: 0.3
+  fusion: attention
+  pca_dim: 64
+  classifier_hidden: 128
+  num_classes: 12
+  branches: both
+  dynamic_input: selected_patch
+train:
+  epochs: 30
+  warmup_epochs: 10
+  batch_pairs: 8
+  lr: 0.001
+  weight_decay: 0.0
+  beta: 0.5
+  gamma: 0.001
+  att_entropy: 0.2
+  temperature: 0.1
+  dropout: 0.3
+  early_stop_patience: 12
+  lr_decay: 0.5
+  lr_decay_every: 15
+  seed: 0
+  device: cpu
+  num_threads: 4
+  refit: true
+  save_checkpoint: true
+  log_every: 4
+variant:
+  name: full
+  block: max_grad
+  order: ordered
+  scl: true
+  fusion: attention
+  branches: both
+  dynamic_input: selected_patch
+folds: [F1, F2, F3]
+seeds: [0]
+output_dir: results
+probes: true

@@ -1,0 +1,33 @@
+[data] real cache data/mit/cache: videos=90 classes=30 clips=1440 winds=[1, 2, 3]
+
+[diag_real_nonorm/N5/F1/s0] clips train=480 val=480 test=480 | params=2.01M
+[diag_real_nonorm/N5/F1/s0] stage-1 warm-up: 5 epochs (SCL=on)
+[diag_real_nonorm/N5/F1/s0] [warm 001] loss=2.0848 scl=0.7250 aux_ce=1.7223
+[diag_real_nonorm/N5/F1/s0] [warm 004] loss=0.3019 scl=0.3338 aux_ce=0.1351
+[diag_real_nonorm/N5/F1/s0] PCA fitted on 480 clips: 96 components
+[diag_real_nonorm/N5/F1/s0] [warm 005] val acc=5.42 f1=3.12
+[diag_real_nonorm/N5/F1/s0] [joint 006] loss=2.5892 ce=2.3470 scl=0.3345 reg=125.0121 | val acc=50.00 f1=48.73 a_s=0.04
+[diag_real_nonorm/N5/F1/s0] [joint 007] loss=1.0822 ce=0.8287 scl=0.2685 reg=142.9085 | val acc=57.50 f1=54.40 a_s=0.06
+[diag_real_nonorm/N5/F1/s0] [joint 008] loss=0.4821 ce=0.2619 scl=0.2405 reg=145.4150 | val acc=57.50 f1=54.49 a_s=0.12
+[diag_real_nonorm/N5/F1/s0] [joint 009] loss=0.3344 ce=0.1632 scl=0.2445 reg=129.3273 | val acc=59.17 f1=56.63 a_s=0.22
+[diag_real_nonorm/N5/F1/s0] [joint 010] loss=0.2611 ce=0.1039 scl=0.2773 reg=118.9763 | val acc=58.96 f1=55.45 a_s=0.23
+[diag_real_nonorm/N5/F1/s0] [joint 011] loss=0.1788 ce=0.0640 scl=0.2565 reg=102.5466 | val acc=62.29 f1=57.32 a_s=0.36
+[diag_real_nonorm/N5/F1/s0] [joint 012] loss=0.1467 ce=0.0559 scl=0.2529 reg=89.2451 | val acc=64.79 f1=59.98 a_s=0.37
+[diag_real_nonorm/N5/F1/s0] [joint 013] loss=0.1113 ce=0.0417 scl=0.2405 reg=81.0186 | val acc=63.12 f1=58.43 a_s=0.37
+[diag_real_nonorm/N5/F1/s0] [joint 014] loss=0.0986 ce=0.0398 scl=0.2241 reg=78.5574 | val acc=63.75 f1=59.05 a_s=0.37
+[diag_real_nonorm/N5/F1/s0] [joint 015] loss=0.1122 ce=0.0335 scl=0.2766 reg=73.4265 | val acc=63.12 f1=58.95 a_s=0.39
+[diag_real_nonorm/N5/F1/s0] [joint 016] loss=0.0927 ce=0.0344 scl=0.2491 reg=68.5944 | val acc=63.33 f1=59.23 a_s=0.41
+[diag_real_nonorm/N5/F1/s0] [joint 017] loss=0.1276 ce=0.0285 scl=0.3336 reg=67.7210 | val acc=63.12 f1=59.19 a_s=0.42
+[diag_real_nonorm/N5/F1/s0] [joint 018] loss=0.0675 ce=0.0279 scl=0.2220 reg=64.8415 | val acc=62.92 f1=59.24 a_s=0.44
+[diag_real_nonorm/N5/F1/s0] restored best epoch 12 (val f1=59.98)
+[diag_real_nonorm/N5/F1/s0] inner-val acc=64.79 f1=59.98
+[diag_real_nonorm/N5/F1/s0] TEST acc=61.67 precision=61.43 recall=61.67 f1=56.66 alpha_s=0.39
+
+========================================================================================
+VARIANT SUMMARY (clip-level, folds averaged per seed, mean +/- sample SD over seeds)
+========================================================================================
+variant         M-Acc       M-Pr       M-Re       M-F1
+N5            61.67±0.00    61.43±0.00    61.67±0.00    56.66±0.00
+========================================================================================
+
+[done] 1 runs in 380.6s -> results/diag_real_nonorm

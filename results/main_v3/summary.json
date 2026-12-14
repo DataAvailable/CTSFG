@@ -1,0 +1,301 @@
+{
+  "tag": "main_v3",
+  "variants": [
+    "full"
+  ],
+  "folds": [
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "seeds": [
+    0
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "cuda": false,
+    "device_count": 0,
+    "cpu_threads": 4,
+    "platform": "x86_64"
+  },
+  "config": {
+    "data": {
+      "root": "data/synthetic",
+      "manifest": "manifest.json",
+      "clip_frames": 16,
+      "sample_interval": 2,
+      "window_stride": 4,
+      "frame_size": 128,
+      "static_size": 96,
+      "patch_size": 64,
+      "roi_size": 96,
+      "num_classes": 12,
+      "max_clips_per_video": 0,
+      "gabor": true,
+      "dynamic_norm": "clip",
+      "seg_mode": "unet",
+      "seg_checkpoint": "checkpoints/seg_unet.pt"
+    },
+    "model": {
+      "hidden_dim": 128,
+      "static_arch": "compact",
+      "static_width": 32,
+      "vit_depth": 2,
+      "vit_heads": 4,
+      "vit_mlp_ratio": 2.0,
+      "dropout": 0.3,
+      "fusion": "attention",
+      "pca_dim": 64,
+      "classifier_hidden": 128,
+      "num_classes": 12,
+      "branches": "both",
+      "dynamic_input": "selected_patch"
+    },
+    "train": {
+      "epochs": 30,
+      "warmup_epochs": 10,
+      "batch_pairs": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "beta": 0.5,
+      "gamma": 0.001,
+      "att_entropy": 0.2,
+      "temperature": 0.1,
+      "dropout": 0.3,
+      "early_stop_patience": 12,
+      "lr_decay": 0.5,
+      "lr_decay_every": 15,
+      "seed": 0,
+      "device": "cpu",
+      "num_threads": 4,
+      "refit": true,
+      "save_checkpoint": true,
+      "log_every": 4
+    },
+    "variant": {
+      "name": "full",
+      "block": "max_grad",
+      "order": "ordered",
+      "scl": true,
+      "fusion": "attention",
+      "branches": "both",
+      "dynamic_input": "selected_patch"
+    },
+    "folds": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "seeds": [
+      0
+    ],
+    "output_dir": "results",
+    "probes": true
+  },
+  "aggregate": {
+    "full": {
+      "overall": {
+        "acc": {
+          "mean": 0.7000000000000001,
+          "std": 0.0,
+          "n": 1
+        },
+        "precision": {
+          "mean": 0.7260675829335304,
+          "std": 0.0,
+          "n": 1
+        },
+        "recall": {
+          "mean": 0.6999999999999998,
+          "std": 0.0,
+          "n": 1
+        },
+        "f1": {
+          "mean": 0.6864836673668853,
+          "std": 0.0,
+          "n": 1
+        }
+      },
+      "per_fold": {
+        "F1": {
+          "acc": {
+            "mean": 0.6833333333333333,
+            "std": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.707269983871543,
+            "std": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.6833333333333332,
+            "std": 0.0,
+            "n": 1
+          },
+          "f1": {
+            "mean": 0.6629249593455419,
+            "std": 0.0,
+            "n": 1
+          }
+        },
+        "F2": {
+          "acc": {
+            "mean": 0.7416666666666667,
+            "std": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.7757632925556776,
+            "std": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.7416666666666666,
+            "std": 0.0,
+            "n": 1
+          },
+          "f1": {
+            "mean": 0.7313453855632913,
+            "std": 0.0,
+            "n": 1
+          }
+        },
+        "F3": {
+          "acc": {
+            "mean": 0.675,
+            "std": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.6951694723733705,
+            "std": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.6749999999999999,
+            "std": 0.0,
+            "n": 1
+          },
+          "f1": {
+            "mean": 0.6651806571918224,
+            "std": 0.0,
+            "n": 1
+          }
+        }
+      },
+      "per_seed": {
+        "0": {
+          "acc": {
+            "mean": 0.7000000000000001,
+            "std": 0.03632415786283894,
+            "n": 3
+          },
+          "precision": {
+            "mean": 0.7260675829335304,
+            "std": 0.04346093948324095,
+            "n": 3
+          },
+          "recall": {
+            "mean": 0.6999999999999998,
+            "std": 0.03632415786283894,
+            "n": 3
+          },
+          "f1": {
+            "mean": 0.6864836673668853,
+            "std": 0.03886775479550814,
+            "n": 3
+          }
+        }
+      },
+      "probes": {
+        "dynamic": {
+          "acc": {
+            "mean": 0.13472222222222222,
+            "std": 0.031549490810001524,
+            "n": 3
+          },
+          "auc": {
+            "mean": 0.6110732323232323,
+            "std": 0.035359911041263105,
+            "n": 3
+          },
+          "f1": {
+            "mean": 0.12669429149986391,
+            "std": 0.03389883533836477,
+            "n": 3
+          },
+          "precision": {
+            "mean": 0.12982647179111448,
+            "std": 0.037599333449434114,
+            "n": 3
+          },
+          "recall": {
+            "mean": 0.13472222222222222,
+            "std": 0.0315494908100015,
+            "n": 3
+          }
+        },
+        "fused": {
+          "acc": {
+            "mean": 0.6902777777777778,
+            "std": 0.025115474055590472,
+            "n": 3
+          },
+          "auc": {
+            "mean": 0.9779671717171716,
+            "std": 0.0038256794421464816,
+            "n": 3
+          },
+          "f1": {
+            "mean": 0.6824362809869124,
+            "std": 0.02603038589333392,
+            "n": 3
+          },
+          "precision": {
+            "mean": 0.7083754506486017,
+            "std": 0.02647086629565725,
+            "n": 3
+          },
+          "recall": {
+            "mean": 0.6902777777777778,
+            "std": 0.025115474055590472,
+            "n": 3
+          }
+        },
+        "static": {
+          "acc": {
+            "mean": 0.4861111111111111,
+            "std": 0.006364688465216423,
+            "n": 3
+          },
+          "auc": {
+            "mean": 0.9501704545454545,
+            "std": 0.0018255650281971878,
+            "n": 3
+          },
+          "f1": {
+            "mean": 0.4722576740114619,
+            "std": 0.00183044782266992,
+            "n": 3
+          },
+          "precision": {
+            "mean": 0.4739148281266057,
+            "std": 0.00814443323768445,
+            "n": 3
+          },
+          "recall": {
+            "mean": 0.48611111111111116,
+            "std": 0.006364688465216428,
+            "n": 3
+          }
+        }
+      },
+      "num_runs": 3
+    }
+  },
+  "elapsed_seconds": 915.6289496421814
+}

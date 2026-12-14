@@ -1,0 +1,90 @@
+[data] using U-Net segmenter checkpoints/seg_unet.pt
+[data] videos=144 classes=12 clips=720 winds=[1, 2, 3]
+
+[abl_table8/R1/F1/s0] clips train=240 val=240 test=240 | params=2.01M
+[abl_table8/R1/F1/s0] stage-1 warm-up: 10 epochs (SCL=off)
+[abl_table8/R1/F1/s0] [warm 001] loss=2.3283 scl=0.0000 aux_ce=2.3283
+[abl_table8/R1/F1/s0] [warm 004] loss=1.2008 scl=0.0000 aux_ce=1.2008
+[abl_table8/R1/F1/s0] [warm 008] loss=1.0684 scl=0.0000 aux_ce=1.0684
+[abl_table8/R1/F1/s0] PCA fitted on 240 clips: 64 components
+[abl_table8/R1/F1/s0] [warm 010] val acc=1.67 f1=2.23
+[abl_table8/R1/F1/s0] [joint 011] loss=2.2410 ce=2.2801 scl=0.0000 reg=99.5120 | val acc=27.92 f1=22.80 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 012] loss=1.8085 ce=1.8290 scl=0.0000 reg=118.1474 | val acc=32.92 f1=19.54 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 013] loss=1.6237 ce=1.6324 scl=0.0000 reg=129.9643 | val acc=45.83 f1=39.38 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 014] loss=1.3959 ce=1.3990 scl=0.0000 reg=135.5927 | val acc=42.08 f1=37.60 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 015] loss=1.1949 ce=1.2019 scl=0.0000 reg=131.5938 | val acc=41.25 f1=33.31 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 016] loss=0.9840 ce=0.9928 scl=0.0000 reg=129.8179 | val acc=47.50 f1=40.55 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 017] loss=1.1504 ce=1.1631 scl=0.0000 reg=125.8956 | val acc=49.17 f1=43.80 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 018] loss=0.9464 ce=0.9563 scl=0.0000 reg=128.6969 | val acc=44.58 f1=35.74 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 019] loss=0.8025 ce=0.8133 scl=0.0000 reg=127.8307 | val acc=48.75 f1=39.89 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 020] loss=0.8012 ce=0.8138 scl=0.0000 reg=126.0622 | val acc=54.17 f1=47.89 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 021] loss=0.6427 ce=0.6537 scl=0.0000 reg=127.5798 | val acc=48.33 f1=42.19 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 022] loss=0.7837 ce=0.7895 scl=0.0000 reg=132.7588 | val acc=55.42 f1=52.53 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 023] loss=0.8145 ce=0.8430 scl=0.0000 reg=110.1360 | val acc=56.67 f1=52.99 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 024] loss=0.5962 ce=0.6229 scl=0.0000 reg=111.9464 | val acc=57.92 f1=54.04 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 025] loss=0.4953 ce=0.5177 scl=0.0000 reg=116.2272 | val acc=64.17 f1=60.97 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 026] loss=0.6670 ce=0.6916 scl=0.0000 reg=113.9877 | val acc=66.67 f1=64.05 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 027] loss=0.4902 ce=0.5080 scl=0.0000 reg=120.8245 | val acc=63.75 f1=60.39 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 028] loss=0.4298 ce=0.4551 scl=0.0000 reg=113.3474 | val acc=64.58 f1=62.44 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 029] loss=0.4091 ce=0.4384 scl=0.0000 reg=109.3174 | val acc=71.25 f1=69.12 a_s=0.50
+[abl_table8/R1/F1/s0] [joint 030] loss=0.5216 ce=0.5515 scl=0.0000 reg=108.7071 | val acc=62.92 f1=58.70 a_s=0.50
+[abl_table8/R1/F1/s0] restored best epoch 29 (val f1=69.12)
+[abl_table8/R1/F1/s0] inner-val acc=71.25 f1=69.12
+[abl_table8/R1/F1/s0] TEST acc=71.67 precision=72.82 recall=71.67 f1=71.20 alpha_s=0.50
+[abl_table8/R1/F1/s0] probe static: acc=49.17 auc=0.9530
+[abl_table8/R1/F1/s0] probe dynamic: acc=12.08 auc=0.6135
+[abl_table8/R1/F1/s0] probe fused: acc=73.33 auc=0.9686
+
+[abl_table8/R5/F1/s0] clips train=240 val=240 test=240 | params=2.01M
+[abl_table8/R5/F1/s0] stage-1 warm-up: 10 epochs (SCL=on)
+[abl_table8/R5/F1/s0] [warm 001] loss=3.0894 scl=1.5787 aux_ce=2.3000
+[abl_table8/R5/F1/s0] [warm 004] loss=1.5826 scl=1.0229 aux_ce=1.0712
+[abl_table8/R5/F1/s0] [warm 008] loss=1.6209 scl=1.1480 aux_ce=1.0469
+[abl_table8/R5/F1/s0] PCA fitted on 240 clips: 64 components
+[abl_table8/R5/F1/s0] [warm 010] val acc=9.17 f1=4.59
+[abl_table8/R5/F1/s0] [joint 011] loss=2.6927 ce=2.2314 scl=0.9817 reg=109.1490 | val acc=51.67 f1=38.95 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 012] loss=2.2038 ce=1.6895 scl=1.0666 reg=119.6623 | val acc=45.00 f1=35.64 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 013] loss=1.9420 ce=1.4363 scl=0.9972 reg=145.6848 | val acc=49.58 f1=44.91 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 014] loss=1.7852 ce=1.2652 scl=1.0095 reg=153.8743 | val acc=36.67 f1=29.02 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 015] loss=1.4759 ce=1.0174 scl=0.8954 reg=149.4176 | val acc=54.17 f1=47.23 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 016] loss=1.3510 ce=0.9126 scl=0.8709 reg=141.6538 | val acc=52.50 f1=47.48 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 017] loss=1.3573 ce=0.8648 scl=0.9806 reg=140.8268 | val acc=62.08 f1=54.44 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 018] loss=1.2288 ce=0.7930 scl=0.8656 reg=141.6650 | val acc=59.17 f1=55.49 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 019] loss=1.1998 ce=0.6996 scl=1.0113 reg=133.2194 | val acc=62.92 f1=61.44 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 020] loss=1.1425 ce=0.7054 scl=0.8673 reg=142.0951 | val acc=51.25 f1=47.57 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 021] loss=1.1040 ce=0.6440 scl=0.9079 reg=144.6654 | val acc=67.92 f1=65.06 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 022] loss=0.9489 ce=0.5766 scl=0.7359 reg=142.9323 | val acc=60.00 f1=56.37 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 023] loss=1.2407 ce=0.7644 scl=0.9798 reg=125.0851 | val acc=63.33 f1=59.60 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 024] loss=0.9706 ce=0.6028 scl=0.7754 reg=118.7039 | val acc=61.67 f1=56.73 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 025] loss=0.8875 ce=0.5163 scl=0.7717 reg=124.0440 | val acc=67.08 f1=64.82 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 026] loss=0.8901 ce=0.5008 scl=0.8245 reg=115.6646 | val acc=67.92 f1=65.12 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 027] loss=0.7344 ce=0.3758 scl=0.7559 reg=119.2883 | val acc=65.42 f1=63.34 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 028] loss=0.8505 ce=0.4695 scl=0.7941 reg=122.6391 | val acc=68.33 f1=64.08 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 029] loss=0.7982 ce=0.4080 scl=0.8190 reg=119.3949 | val acc=67.50 f1=64.08 a_s=0.50
+[abl_table8/R5/F1/s0] [joint 030] loss=0.8263 ce=0.4773 scl=0.7439 reg=115.6749 | val acc=67.50 f1=64.53 a_s=0.50
+[abl_table8/R5/F1/s0] restored best epoch 26 (val f1=65.12)
+[abl_table8/R5/F1/s0] inner-val acc=67.92 f1=65.12
+[abl_table8/R5/F1/s0] TEST acc=72.50 precision=74.11 recall=72.50 f1=71.93 alpha_s=0.50
+[abl_table8/R5/F1/s0] probe static: acc=41.25 auc=0.9463
+[abl_table8/R5/F1/s0] probe dynamic: acc=16.67 auc=0.6454
+[abl_table8/R5/F1/s0] probe fused: acc=68.75 auc=0.9763
+
+========================================================================================
+VARIANT SUMMARY (clip-level, folds averaged per seed, mean +/- sample SD over seeds)
+========================================================================================
+variant         M-Acc       M-Pr       M-Re       M-F1
+R1            71.67±0.00    72.82±0.00    71.67±0.00    71.20±0.00
+R5            72.50±0.00    74.11±0.00    72.50±0.00    71.93±0.00
+
+representation probes [R1] (macro-AUC):
+  static   AUC=0.9530±0.0000  acc=49.17%
+  dynamic  AUC=0.6135±0.0000  acc=12.08%
+  fused    AUC=0.9686±0.0000  acc=73.33%
+
+representation probes [R5] (macro-AUC):
+  static   AUC=0.9463±0.0000  acc=41.25%
+  dynamic  AUC=0.6454±0.0000  acc=16.67%
+  fused    AUC=0.9763±0.0000  acc=68.75%
+========================================================================================
+
+[done] 2 runs in 312.1s -> results/abl_table8

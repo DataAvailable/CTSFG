@@ -1,0 +1,65 @@
+# Paper-scale configuration (Table II / Table IX).
+# Requires the MIT Fabric Properties Dataset videos prepared in the format
+# described in README.md.  This configuration matches the reported settings:
+# 30 classes, ResNet-18 static encoder, 768-d ViT with 2 layers, 16x64x64
+# patches, 100 epochs with PCA fitted after epoch 30, 5 seeds, 3 folds.
+data:
+  root: data/mit_fabric
+  manifest: manifest.json
+  clip_frames: 16
+  sample_interval: 2
+  window_stride: 8
+  frame_size: 480
+  static_size: 224
+  patch_size: 64
+  roi_size: 96
+  num_classes: 30
+  gabor: true
+  dynamic_norm: clip
+  seg_mode: unet
+  seg_checkpoint: checkpoints/seg_unet_mit.pt
+model:
+  hidden_dim: 768
+  static_arch: resnet18
+  static_width: 32
+  vit_depth: 2
+  vit_heads: 8
+  vit_mlp_ratio: 4.0
+  dropout: 0.4
+  fusion: attention
+  pca_dim: 512
+  classifier_hidden: 512
+  num_classes: 30
+  branches: both
+  dynamic_input: selected_patch
+train:
+  epochs: 100
+  warmup_epochs: 30
+  batch_pairs: 32
+  lr: 0.000006
+  weight_decay: 0.0
+  beta: 0.5
+  gamma: 0.001
+  temperature: 0.1
+  dropout: 0.4
+  early_stop_patience: 15
+  lr_decay: 0.5
+  lr_decay_every: 30
+  seed: 0
+  device: cuda
+  num_threads: 8
+  refit: true
+  save_checkpoint: true
+  log_every: 5
+variant:
+  name: full
+  block: max_grad
+  order: ordered
+  scl: true
+  fusion: attention
+  branches: both
+  dynamic_input: selected_patch
+folds: [F1, F2, F3]
+seeds: [0, 1, 2, 3, 4]
+output_dir: results
+probes: true

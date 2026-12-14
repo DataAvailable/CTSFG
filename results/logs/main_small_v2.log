@@ -1,0 +1,60 @@
+[data] using U-Net segmenter checkpoints/seg_unet.pt
+[data] videos=72 classes=12 clips=216 winds=[1, 2, 3]
+
+[main_small_v2/full/F1/s0] clips train=72 val=72 test=72 | params=2.01M
+[main_small_v2/full/F1/s0] stage-1 warm-up: 8 epochs (SCL=on)
+[main_small_v2/full/F1/s0] [warm 001] loss=1.0229 scl=1.0229 aux_ce=0.0000
+[main_small_v2/full/F1/s0] [warm 004] loss=0.6567 scl=0.6567 aux_ce=0.0000
+[main_small_v2/full/F1/s0] [warm 008] loss=0.5165 scl=0.5165 aux_ce=0.0000
+[main_small_v2/full/F1/s0] PCA fitted on 72 clips: 64 components
+[main_small_v2/full/F1/s0] [warm 008] val acc=4.17 f1=1.85
+[main_small_v2/full/F1/s0] [joint 009] loss=3.3453 ce=2.4023 scl=1.5767 reg=154.6456 | val acc=25.00 f1=10.07 a_s=0.91
+[main_small_v2/full/F1/s0] [joint 010] loss=3.4044 ce=2.5299 scl=1.4711 reg=138.8923 | val acc=33.33 f1=17.78 a_s=0.96
+[main_small_v2/full/F1/s0] [joint 011] loss=2.9996 ce=2.2400 scl=1.2612 reg=128.9664 | val acc=33.33 f1=17.78 a_s=0.98
+[main_small_v2/full/F1/s0] [joint 012] loss=2.8782 ce=2.1306 scl=1.2644 reg=115.3994 | val acc=29.17 f1=15.56 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 013] loss=2.8273 ce=2.1523 scl=1.0753 reg=137.3710 | val acc=25.00 f1=11.27 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 014] loss=2.6721 ce=1.9195 scl=1.2416 reg=131.7772 | val acc=41.67 f1=25.56 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 015] loss=2.5845 ce=1.9251 scl=1.0434 reg=137.7118 | val acc=40.28 f1=27.55 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 016] loss=2.4380 ce=1.7019 scl=1.1901 reg=141.1060 | val acc=33.33 f1=22.69 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 017] loss=2.5197 ce=1.9016 scl=0.9235 reg=156.2950 | val acc=47.22 f1=35.54 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 018] loss=2.2283 ce=1.5383 scl=1.0800 reg=149.9220 | val acc=45.83 f1=31.11 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 019] loss=2.1512 ce=1.5226 scl=0.9320 reg=162.6310 | val acc=41.67 f1=25.56 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 020] loss=1.9842 ce=1.3715 scl=0.9081 reg=158.6399 | val acc=41.67 f1=25.56 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 021] loss=2.0795 ce=1.5074 scl=0.8175 reg=163.3360 | val acc=48.61 f1=32.39 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 022] loss=2.0834 ce=1.4338 scl=0.9664 reg=166.4722 | val acc=50.00 f1=33.33 a_s=0.99
+[main_small_v2/full/F1/s0] [joint 023] loss=2.5083 ce=1.5971 scl=1.5028 reg=159.8167 | val acc=45.83 f1=30.32 a_s=0.99
+[main_small_v2/full/F1/s0] early stopping at epoch 23
+[main_small_v2/full/F1/s0] restored best epoch 17 (val f1=35.54)
+[main_small_v2/full/F1/s0] inner-val acc=47.22 f1=35.54
+[main_small_v2/full/F1/s0][refit] stage-1 warm-up: 5 epochs (SCL=on)
+[main_small_v2/full/F1/s0][refit] [warm 001] loss=0.8375 scl=0.8375 aux_ce=0.0000
+[main_small_v2/full/F1/s0][refit] [warm 004] loss=0.5328 scl=0.5328 aux_ce=0.0000
+[main_small_v2/full/F1/s0][refit] PCA fitted on 144 clips: 64 components
+[main_small_v2/full/F1/s0][refit] [joint 006] loss=3.1178 ce=2.4852 scl=1.1803
+[main_small_v2/full/F1/s0][refit] [joint 007] loss=2.6728 ce=2.0995 scl=1.0413
+[main_small_v2/full/F1/s0][refit] [joint 008] loss=2.6248 ce=1.9807 scl=1.1299
+[main_small_v2/full/F1/s0][refit] [joint 009] loss=2.3893 ce=1.6887 scl=1.2085
+[main_small_v2/full/F1/s0][refit] [joint 010] loss=2.3512 ce=1.6450 scl=1.1772
+[main_small_v2/full/F1/s0][refit] [joint 011] loss=2.1364 ce=1.4575 scl=1.1181
+[main_small_v2/full/F1/s0][refit] [joint 012] loss=2.1154 ce=1.4430 scl=1.0970
+[main_small_v2/full/F1/s0][refit] [joint 013] loss=2.3092 ce=1.6377 scl=1.1255
+[main_small_v2/full/F1/s0][refit] [joint 014] loss=2.1216 ce=1.4622 scl=1.1154
+[main_small_v2/full/F1/s0][refit] [joint 015] loss=1.8987 ce=1.2846 scl=1.0140
+[main_small_v2/full/F1/s0][refit] [joint 016] loss=2.0048 ce=1.4044 scl=0.9619
+[main_small_v2/full/F1/s0][refit] [joint 017] loss=1.9090 ce=1.2494 scl=1.0785
+[main_small_v2/full/F1/s0] TEST acc=50.00 precision=25.00 recall=50.00 f1=33.33 alpha_s=1.00
+Traceback (most recent call last):
+  File "/data/shared/paper-repro/scripts/run_experiment.py", line 51, in <module>
+    main()
+  File "/data/shared/paper-repro/scripts/run_experiment.py", line 47, in main
+    run_experiment(cfg, variants, tag=tag, folds=folds, seeds=seeds)
+  File "/data/shared/paper-repro/ctsfg/experiments/runner.py", line 288, in run_experiment
+    all_runs.extend(run_variant(ctx, variant, tag,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/shared/paper-repro/ctsfg/experiments/runner.py", line 239, in run_variant
+    probes = probe_representations(train_reps, test_reps,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/shared/paper-repro/ctsfg/train.py", line 324, in probe_representations
+    clf = LogisticRegression(max_iter=1000, C=1.0, multi_class="multinomial")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LogisticRegression.__init__() got an unexpected keyword argument 'multi_class'

@@ -1,0 +1,82 @@
+[data] real cache data/mit/cache: videos=90 classes=30 clips=1440 winds=[1, 2, 3]
+
+[real_table7/A/F1/s0] clips train=480 val=480 test=480 | params=2.02M
+[real_table7/A/F1/s0] stage-1 warm-up: 5 epochs (SCL=off)
+[real_table7/A/F1/s0] [warm 001] loss=1.2904 scl=0.0000 aux_ce=1.2904
+[real_table7/A/F1/s0] [warm 004] loss=0.0845 scl=0.0000 aux_ce=0.0845
+[real_table7/A/F1/s0] PCA fitted on 480 clips: 96 components
+[real_table7/A/F1/s0] [warm 005] val acc=1.04 f1=0.77
+[real_table7/A/F1/s0] [joint 006] loss=2.2685 ce=2.1844 scl=0.0000 reg=128.7827 | val acc=52.71 f1=51.01 a_s=0.04
+[real_table7/A/F1/s0] [joint 007] loss=0.8526 ce=0.7378 scl=0.0000 reg=143.3542 | val acc=62.08 f1=58.06 a_s=0.06
+[real_table7/A/F1/s0] [joint 008] loss=0.3195 ce=0.2587 scl=0.0000 reg=133.0254 | val acc=64.58 f1=61.14 a_s=0.21
+[real_table7/A/F1/s0] [joint 009] loss=0.1538 ce=0.1346 scl=0.0000 reg=120.4326 | val acc=61.67 f1=59.30 a_s=0.28
+[real_table7/A/F1/s0] [joint 010] loss=0.0964 ce=0.0815 scl=0.0000 reg=117.4156 | val acc=62.71 f1=59.68 a_s=0.25
+[real_table7/A/F1/s0] [joint 011] loss=0.0395 ce=0.0576 scl=0.0000 reg=103.1307 | val acc=64.38 f1=60.35 a_s=0.35
+[real_table7/A/F1/s0] [joint 012] loss=0.0260 ce=0.0549 scl=0.0000 reg=97.2180 | val acc=63.12 f1=59.31 a_s=0.39
+[real_table7/A/F1/s0] [joint 013] loss=0.0810 ce=0.1152 scl=0.0000 reg=93.4581 | val acc=61.67 f1=59.59 a_s=0.36
+[real_table7/A/F1/s0] [joint 014] loss=0.0490 ce=0.0833 scl=0.0000 reg=91.9175 | val acc=66.04 f1=62.40 a_s=0.38
+[real_table7/A/F1/s0] [joint 015] loss=-0.0049 ce=0.0407 scl=0.0000 reg=86.1820 | val acc=63.96 f1=60.17 a_s=0.41
+[real_table7/A/F1/s0] [joint 016] loss=-0.0227 ce=0.0303 scl=0.0000 reg=81.5228 | val acc=63.54 f1=58.97 a_s=0.42
+[real_table7/A/F1/s0] [joint 017] loss=-0.0297 ce=0.0259 scl=0.0000 reg=79.4304 | val acc=64.38 f1=59.91 a_s=0.44
+[real_table7/A/F1/s0] [joint 018] loss=-0.0334 ce=0.0254 scl=0.0000 reg=76.9635 | val acc=65.83 f1=61.47 a_s=0.44
+[real_table7/A/F1/s0] restored best epoch 14 (val f1=62.40)
+[real_table7/A/F1/s0] inner-val acc=66.04 f1=62.40
+[real_table7/A/F1/s0] TEST acc=58.96 precision=57.13 recall=58.96 f1=52.81 alpha_s=0.39
+
+[real_table7/D/F1/s0] clips train=480 val=480 test=480 | params=2.02M
+[real_table7/D/F1/s0] stage-1 warm-up: 5 epochs (SCL=on)
+[real_table7/D/F1/s0] [warm 001] loss=1.8704 scl=0.6475 aux_ce=1.5466
+[real_table7/D/F1/s0] [warm 004] loss=0.3087 scl=0.3118 aux_ce=0.1527
+[real_table7/D/F1/s0] PCA fitted on 480 clips: 96 components
+[real_table7/D/F1/s0] [warm 005] val acc=3.75 f1=2.10
+[real_table7/D/F1/s0] [joint 006] loss=2.4759 ce=2.2584 scl=0.3038 reg=123.3509 | val acc=53.75 f1=50.26 a_s=0.10
+[real_table7/D/F1/s0] [joint 007] loss=1.0183 ce=0.7820 scl=0.2676 reg=140.2106 | val acc=63.75 f1=60.20 a_s=0.09
+[real_table7/D/F1/s0] [joint 008] loss=0.4451 ce=0.2499 scl=0.2430 reg=137.6613 | val acc=60.42 f1=57.37 a_s=0.18
+[real_table7/D/F1/s0] [joint 009] loss=0.3172 ce=0.1517 scl=0.2498 reg=127.4196 | val acc=58.54 f1=54.54 a_s=0.28
+[real_table7/D/F1/s0] [joint 010] loss=0.3000 ce=0.1271 scl=0.3007 reg=118.9502 | val acc=63.33 f1=59.52 a_s=0.22
+[real_table7/D/F1/s0] [joint 011] loss=0.1908 ce=0.0634 scl=0.2586 reg=108.6646 | val acc=65.83 f1=61.33 a_s=0.32
+[real_table7/D/F1/s0] [joint 012] loss=0.1499 ce=0.0493 scl=0.2539 reg=97.3796 | val acc=65.62 f1=61.57 a_s=0.34
+[real_table7/D/F1/s0] [joint 013] loss=0.1195 ce=0.0369 scl=0.2426 reg=90.6672 | val acc=66.25 f1=62.39 a_s=0.39
+[real_table7/D/F1/s0] [joint 014] loss=0.1070 ce=0.0380 scl=0.2284 reg=85.4021 | val acc=62.29 f1=58.55 a_s=0.35
+[real_table7/D/F1/s0] [joint 015] loss=0.1239 ce=0.0312 scl=0.2799 reg=83.4555 | val acc=65.00 f1=61.41 a_s=0.37
+[real_table7/D/F1/s0] [joint 016] loss=0.0987 ce=0.0270 scl=0.2513 reg=79.8462 | val acc=65.42 f1=61.60 a_s=0.40
+[real_table7/D/F1/s0] [joint 017] loss=0.1380 ce=0.0274 scl=0.3353 reg=76.7597 | val acc=64.79 f1=60.88 a_s=0.40
+[real_table7/D/F1/s0] [joint 018] loss=0.0781 ce=0.0247 scl=0.2257 reg=74.9154 | val acc=65.83 f1=62.24 a_s=0.40
+[real_table7/D/F1/s0] restored best epoch 13 (val f1=62.39)
+[real_table7/D/F1/s0] inner-val acc=66.25 f1=62.39
+[real_table7/D/F1/s0] TEST acc=55.21 precision=55.63 recall=55.21 f1=48.82 alpha_s=0.40
+
+[real_table7/G/F1/s0] clips train=480 val=480 test=480 | params=2.02M
+[real_table7/G/F1/s0] stage-1 warm-up: 5 epochs (SCL=on)
+[real_table7/G/F1/s0] [warm 001] loss=2.2523 scl=0.8098 aux_ce=1.8474
+[real_table7/G/F1/s0] [warm 004] loss=0.4706 scl=0.4021 aux_ce=0.2696
+[real_table7/G/F1/s0] PCA fitted on 480 clips: 96 components
+[real_table7/G/F1/s0] [warm 005] val acc=0.21 f1=0.16
+[real_table7/G/F1/s0] [joint 006] loss=2.7039 ce=2.4747 scl=0.3893 reg=110.4743 | val acc=44.58 f1=41.20 a_s=0.27
+[real_table7/G/F1/s0] [joint 007] loss=1.2818 ce=1.0374 scl=0.3056 reg=133.3515 | val acc=53.54 f1=49.73 a_s=0.17
+[real_table7/G/F1/s0] [joint 008] loss=0.6102 ce=0.3676 scl=0.2952 reg=139.5146 | val acc=62.08 f1=59.95 a_s=0.22
+[real_table7/G/F1/s0] [joint 009] loss=0.3979 ce=0.2070 scl=0.2588 reg=130.4683 | val acc=57.29 f1=54.74 a_s=0.26
+[real_table7/G/F1/s0] [joint 010] loss=0.3832 ce=0.1901 scl=0.3401 reg=117.9331 | val acc=56.46 f1=53.91 a_s=0.31
+[real_table7/G/F1/s0] [joint 011] loss=0.2819 ce=0.1353 scl=0.2853 reg=110.9637 | val acc=60.21 f1=57.33 a_s=0.32
+[real_table7/G/F1/s0] [joint 012] loss=0.2389 ce=0.1109 scl=0.2771 reg=103.6994 | val acc=57.71 f1=54.90 a_s=0.35
+[real_table7/G/F1/s0] [joint 013] loss=0.1850 ce=0.0676 scl=0.2739 reg=99.5589 | val acc=58.33 f1=54.65 a_s=0.39
+[real_table7/G/F1/s0] [joint 014] loss=0.1622 ce=0.0695 scl=0.2398 reg=95.8877 | val acc=59.58 f1=56.71 a_s=0.36
+[real_table7/G/F1/s0] [joint 015] loss=0.1554 ce=0.0468 scl=0.2933 reg=89.8487 | val acc=61.04 f1=58.04 a_s=0.39
+[real_table7/G/F1/s0] [joint 016] loss=0.1253 ce=0.0405 scl=0.2599 reg=86.6256 | val acc=60.00 f1=57.24 a_s=0.39
+[real_table7/G/F1/s0] [joint 017] loss=0.1560 ce=0.0314 scl=0.3430 reg=84.8065 | val acc=60.21 f1=56.98 a_s=0.41
+[real_table7/G/F1/s0] [joint 018] loss=0.1001 ce=0.0334 scl=0.2312 reg=83.5871 | val acc=57.92 f1=55.10 a_s=0.40
+[real_table7/G/F1/s0] early stopping at epoch 18
+[real_table7/G/F1/s0] restored best epoch 8 (val f1=59.95)
+[real_table7/G/F1/s0] inner-val acc=62.08 f1=59.95
+[real_table7/G/F1/s0] TEST acc=54.79 precision=57.72 recall=54.79 f1=51.88 alpha_s=0.22
+
+========================================================================================
+VARIANT SUMMARY (clip-level, folds averaged per seed, mean +/- sample SD over seeds)
+========================================================================================
+variant         M-Acc       M-Pr       M-Re       M-F1
+A             58.96±0.00    57.13±0.00    58.96±0.00    52.81±0.00
+D             55.21±0.00    55.63±0.00    55.21±0.00    48.82±0.00
+G             54.79±0.00    57.72±0.00    54.79±0.00    51.88±0.00
+========================================================================================
+
+[done] 3 runs in 1833.5s -> results/real_table7

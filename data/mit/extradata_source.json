@@ -1,0 +1,10 @@
+{
+ "source": "cloth0007_wind1.mp4",
+ "codec": "h264",
+ "width": 860,
+ "height": 852,
+ "fps": "2997/100",
+ "frames": 4775,
+ "duration_s": 159.32582582582583,
+ "extradata_hex": "014d401fffe1000d674d401f965406c0dadcf8080401000468ce3c80"
+}
